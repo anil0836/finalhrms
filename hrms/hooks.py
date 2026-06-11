@@ -376,3 +376,18 @@ company_data_to_be_ignored = [
 ignore_translatable_strings_from = ["frappe", "erpnext"]
 employee_holiday_list = ["hrms.utils.holiday_list.get_holiday_list_for_employee"]
 repost_allowed_doctypes = ["Expense Claim"]
+fixtures = [
+    "Client Script",
+    "Server Script",
+    "Workflow",
+    "Workflow State",
+    "Workflow Action Master",
+    "Custom Field",
+    "Property Setter",
+    "Custom DocPerm",
+    "Print Format",
+    "Email Template",
+    "Notification",
+    "Workspace",
+    {"dt": "DocType", "filters": [["custom", "=", 1]]}
+]

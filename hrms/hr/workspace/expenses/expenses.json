@@ -12,7 +12,7 @@
  "docstatus": 0,
  "doctype": "Workspace",
  "for_user": "",
- "hide_custom": 1,
+ "hide_custom": 0,
  "icon": "expenses",
  "idx": 0,
  "is_hidden": 0,
@@ -257,7 +257,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-03-26 14:46:56.009602",
+ "modified": "2026-05-21 11:00:25.041442",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Expenses",
@@ -266,8 +266,12 @@
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
- "roles": [],
- "sequence_id": 6.0,
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 12.0,
  "shortcuts": [],
  "title": "Expenses",
  "type": "Workspace"

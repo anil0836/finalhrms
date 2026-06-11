@@ -184,11 +184,9 @@
   {
    "fieldname": "interview_type",
    "fieldtype": "Link",
-   "in_list_view": 1,
-   "in_standard_filter": 1,
+   "hidden": 1,
    "label": "Interview Type",
-   "options": "Interview Type",
-   "reqd": 1
+   "options": "Interview Type"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -199,7 +197,7 @@
    "link_fieldname": "interview"
   }
  ],
- "modified": "2026-02-19 15:40:38.547112",
+ "modified": "2026-05-08 16:38:29.749556",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Interview",

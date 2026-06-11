@@ -28,6 +28,12 @@
   "cover_letter",
   "resume_attachment",
   "notes",
+  "uploaded_documents",
+  "aadhaar_card",
+  "pan_card",
+  "marksheet_1",
+  "marksheet_2",
+  "profile_photo",
   "source_and_rating_section",
   "source",
   "source_name",
@@ -208,13 +214,43 @@
    "fieldtype": "Button",
    "hidden": 1,
    "label": "Open Resume in New Tab"
+  },
+  {
+   "fieldname": "uploaded_documents",
+   "fieldtype": "HTML",
+   "label": "Uploaded Documents"
+  },
+  {
+   "fieldname": "aadhaar_card",
+   "fieldtype": "Attach",
+   "label": "Aadhaar Card"
+  },
+  {
+   "fieldname": "pan_card",
+   "fieldtype": "Attach",
+   "label": "Pan Card"
+  },
+  {
+   "fieldname": "marksheet_1",
+   "fieldtype": "Attach",
+   "label": "Marksheet 1"
+  },
+  {
+   "fieldname": "marksheet_2",
+   "fieldtype": "Attach",
+   "label": "Marksheet 2"
+  },
+  {
+   "fieldname": "profile_photo",
+   "fieldtype": "Attach",
+   "label": "Profile Photo"
   }
  ],
  "icon": "fa fa-user",
  "idx": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-04-14 11:35:48.142348",
+ "modified": "2026-05-11 08:50:53.187282",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Job Applicant",

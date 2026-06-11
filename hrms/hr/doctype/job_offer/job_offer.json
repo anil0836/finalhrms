@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_import": 1,
- "autoname": "HR-OFF-.YYYY.-.#####",
+ "autoname": "prompt",
  "creation": "2015-03-04 14:20:17.662207",
  "doctype": "DocType",
  "document_type": "Document",
@@ -170,11 +170,11 @@
  ],
  "is_submittable": 1,
  "links": [],
- "modified": "2026-04-09 18:26:35.285541",
+ "modified": "2026-05-21 14:52:48.393759",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Job Offer",
- "naming_rule": "Expression (old style)",
+ "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {
